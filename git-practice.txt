@@ -1,0 +1,2 @@
+My first Git practice file. 
+I am learning how to use Git and GitHub with Kali Linux.
