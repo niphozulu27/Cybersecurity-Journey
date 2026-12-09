@@ -39,3 +39,39 @@ To continuously develop my technical skills, gain practical experience, and buil
 ---
 
 *This repository represents my ongoing learning journey. I believe in consistency, practical experience, and continuous improvement.*
+
+---
+
+## Cisco Networking Basics – Progress Tracker
+
+**Platform:** Cisco Networking Academy (NetAcad)
+
+**Course:** Networking Basics
+
+**Current Status:** In Progress
+
+### Module Progress
+
+| Module | Topic | Status |
+|---|---|---|
+| Module 12 | Network Boundaries and Network Address Translation | Completed |
+| Module 13 | The ARP Process | Completed |
+| Module 14 | Routing Between Networks | Completed |
+| Module 15 | Upcoming | Not Started |
+
+### Skills Developed
+
+- Understanding network boundaries.
+- Understanding Network Address Translation (NAT).
+- Understanding the Address Resolution Protocol (ARP).
+- Understanding routing between networks.
+- Working with Cisco Packet Tracer activities.
+
+### Learning Goals
+
+- Complete the remaining Cisco Networking Basics modules.
+- Strengthen networking fundamentals.
+- Apply networking knowledge through practical exercises.
+- Build a strong foundation for cybersecurity and ethical hacking.
+
+*Progress will be updated as I complete additional modules.*
