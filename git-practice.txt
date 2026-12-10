@@ -39,3 +39,8 @@ Git add does not upload files to GitHub.
 Git commit does not upload files to GitHub.
 Git push publishes committed changes to GitHub.
 Git pull brings remote changes into the local repository.
+
+
+GIT DIFF PRACTICE
+
+I am learning to inspect changes before committing them.
